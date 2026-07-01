@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Regenerated uncompressed output. The shipped dataset under data/ is gzipped and committed;
+# do not commit multi-GB uncompressed regenerations. gzip before adding, or output elsewhere.
+/out/
+/out_full/
+/tmp/
+data/**/*.syslog.csv
+data/**/*.json
+data/**/*.cef
+data/**/*.leef
